@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/DataFiles/">
+    <File Path="menu.txt" />
+    <File Path="USERS.txt" />
+  </Folder>
+  <Project Path="AuthLib/AuthLib.csproj" />
+  <Project Path="Lab3_timp/Lab3_timp.csproj">
+    <BuildDependency Project="MenuLib/MenuLib.csproj" />
+  </Project>
+  <Project Path="MenuLib/MenuLib.csproj" />
+  <Project Path="WpfAppImplicit/WpfAppImplicit.csproj" Id="cf3b4bb5-1bde-4e73-b3b5-591344f6454a">
+    <BuildDependency Project="MenuLib/MenuLib.csproj" />
+  </Project>
+</Solution>
